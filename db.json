@@ -1,0 +1,96 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@turf.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "John Doe",
+      "email": "john@user.com",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": "43ea",
+      "name": "demo",
+      "email": "demo@email.com",
+      "password": "demo123",
+      "role": "user"
+    },
+    {
+      "id": "b6cb",
+      "name": "admin",
+      "email": "admin@email.com",
+      "password": "admin123",
+      "role": "admin"
+    }
+  ],
+  "turfs": [
+    {
+      "id": "1",
+      "title": "Soccer Turf",
+      "location": "Downtown",
+      "price": 500,
+      "description": "Full-size soccer turf with night lighting"
+    },
+    {
+      "id": "2",
+      "title": "Cricket Turf",
+      "location": "City Center",
+      "price": 700,
+      "description": "Indoor cricket turf with professional pitch"
+    },
+    {
+      "id": "3",
+      "title": "Tennis Court",
+      "location": "Sports Complex",
+      "price": 400,
+      "description": "Synthetic tennis court with flood lights"
+    }
+  ],
+  "cart": [],
+  "bookings": [
+    {
+      "id": "64e7",
+      "user": {
+        "id": "43ea",
+        "name": "demo",
+        "email": "demo@email.com",
+        "password": "demo123",
+        "role": "user"
+      },
+      "turf": {
+        "id": "1",
+        "title": "Soccer Turf",
+        "location": "Downtown",
+        "price": 500,
+        "description": "Full-size soccer turf with night lighting"
+      },
+      "quantity": 1,
+      "total": 500
+    },
+    {
+      "id": "5f0b",
+      "user": {
+        "id": "43ea",
+        "name": "demo",
+        "email": "demo@email.com",
+        "password": "demo123",
+        "role": "user"
+      },
+      "turf": {
+        "id": "2",
+        "title": "Cricket Turf",
+        "location": "City Center",
+        "price": 700,
+        "description": "Indoor cricket turf with professional pitch"
+      },
+      "quantity": 1,
+      "total": 700
+    }
+  ]
+}

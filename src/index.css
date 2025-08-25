@@ -1,0 +1,6 @@
+body { background:#f6f7fb; }
+.container-narrow{ max-width:960px; }
+.card{ border-radius:14px; }
+.navbar-brand{ font-weight:700; }
+.form-error{ color:#d00; font-size:0.9rem; margin-top:4px; }
+.table td, .table th{ vertical-align:middle; }
